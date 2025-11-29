@@ -25,7 +25,7 @@ Browse and install community-contributed plugins for UMD.
 
 ## 🛠️ Submit Your Plugin
 
-See [Plugin Submission Guide](Plugin-Submission-Guide) for details.
+See [Plugin Submission Guide](https://github.com/cwlum/universal-manga-downloader/wiki/Plugin%E2%80%90Submission%E2%80%90Guide) for details.
 
 ---
 
