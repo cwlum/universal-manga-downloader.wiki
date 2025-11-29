@@ -63,4 +63,4 @@ Dependencies: requests>=2.28.0, pillow>=10.0.0
 
 ---
 
-Need help? [Open an issue](https://github.com/yourusername/universal-manga-downloader/issues)
+Need help? [Open an issue](https://github.com/cwlum/universal-manga-downloader/issues)
