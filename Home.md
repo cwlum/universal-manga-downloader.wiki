@@ -14,7 +14,7 @@ Browse and install community-contributed plugins for UMD.
 
 | Plugin | Version | Author | Description | Install URL |
 |--------|---------|--------|-------------|-------------|
-| Example Converter | 1.0.0 | Demo | Example format converter | [Copy URL](https://raw.githubusercontent.com/yourusername/universal-manga-downloader/main/community-plugins/converters/example_converter.py) |
+| CBR Converter | 1.0.0 | UMD Community | Convert manga chapters to CBR (Comic Book RAR) format for comic book readers Users need to install RAR command-line tool: Windows: Download WinRAR from https://www.rarlab.com/download.htm, macOS: brew install rar, Linux: sudo apt-get install rar (Debian/Ubuntu) or equivalent| [Copy URL](https://raw.githubusercontent.com/cwlum/universal-manga-downloader/main/community-plugins/converters/cbr_converter.py) |
 
 ## 🚀 How to Install
 
